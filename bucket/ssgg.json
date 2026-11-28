@@ -1,17 +1,17 @@
 {
-    "version": "0.1.23",
+    "version": "0.2.0",
     "description": "Open-source SteelSeries GG replacement: RGB lighting, GameSense-compatible server, profiles",
     "homepage": "https://github.com/Ven0m0/steelseriesgg-rs",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/Ven0m0/steelseriesgg-rs/releases/download/v0.1.23/ssgg-windows-x86_64-v3.exe#/ssgg.exe",
-                "https://github.com/Ven0m0/steelseriesgg-rs/releases/download/v0.1.23/ssgg-gui-windows-x86_64-v3.exe#/ssgg-gui.exe"
+                "https://github.com/Ven0m0/steelseriesgg-rs/releases/download/v0.2.0/ssgg-windows-x86_64-v3.exe#/ssgg.exe",
+                "https://github.com/Ven0m0/steelseriesgg-rs/releases/download/v0.2.0/ssgg-gui-windows-x86_64-v3.exe#/ssgg-gui.exe"
             ],
             "hash": [
-                "2ac8fbd5e37593ff48cf10a82290ec15332bca208694f0a44a96f25f63433c9d",
-                "396447f53aedc3558c9e043f92e4859714e446bcd0d44e5c14cf1f9e33cb962c"
+                "f2d83702cf5a1642d9c8042ca160d27fd6abf576e6b2b48aa4cd892af6f93041",
+                "5084875485de7e4e587f40b1761e008383832654ad8c55a7971035a2f395c52e"
             ]
         }
     },
