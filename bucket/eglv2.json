@@ -1,5 +1,5 @@
 {
-    "version": "0.133.0",
+    "version": "0.134.0",
     "description": "Epic Games Launcher v2 preview (new Tauri-based launcher)",
     "homepage": "https://launcher.epicgames.com",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Installs to $env:LOCALAPPDATA\\Epic Games\\Launcher, outside Scoop. The launcher updates itself.",
     "architecture": {
         "64bit": {
-            "url": "https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.133.0%2Bg3dfbc8d/Windows/EpicGamesLauncherSetup.exe#/setup.exe",
-            "hash": "035effdcbadfaceef72c9523b2e09c0b131f9ca1c7d26c2ed8bd3d62a58d3954"
+            "url": "https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.134.0%2Bgbf12404/Windows/EpicGamesLauncherSetup.exe#/setup.exe",
+            "hash": "d73b5f9603d098bdeec8ee932603a546d4270d65f4ca26a37d6d724c64d829bb"
         }
     },
     "installer": {
