@@ -11,6 +11,7 @@ scoop install ven0m0/azaharplus
 scoop install ven0m0/gmk-driver
 scoop install ven0m0/ssgg
 scoop install ven0m0/eglv2
+scoop install ven0m0/gmk-linux
 ```
 
 ## Apps
@@ -22,3 +23,4 @@ scoop install ven0m0/eglv2
 | [gmk-driver](bucket/gmk-driver.json) | Windows driver for Gaming Mod Kits joysticks and controllers |
 | [ssgg](bucket/ssgg.json) | Open-source SteelSeries GG replacement: RGB lighting, GameSense-compatible server, profiles |
 | [eglv2](bucket/eglv2.json) | Epic Games Launcher v2 preview |
+| [gmk-linux](bucket/gmk-linux.json) | Userspace driver for GMK game controllers (virtual Xbox gamepad via ViGEmBus, x86-64-v3 build) |
