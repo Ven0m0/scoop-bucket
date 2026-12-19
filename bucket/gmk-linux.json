@@ -1,28 +1,28 @@
 {
-  "version": "0.3.0",
-  "description": "Userspace driver for GMK game controllers: virtual Xbox gamepad (ViGEmBus) and SendInput keyboard (x86-64-v3 build)",
-  "homepage": "https://github.com/Ven0m0/gmk-linux",
-  "license": "MIT",
-  "notes": "Requires the ViGEmBus driver for the virtual Xbox controller: https://github.com/nefarius/ViGEmBus/releases. This is the x86-64-v3 build (AVX2; Haswell / Zen 1 and newer).",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/Ven0m0/gmk-linux/releases/download/gmk-linux-v0.3.0/gmk-linux-windows-x86_64-v3.exe#/gmk-linux.exe",
-      "hash": "db6bbdf15b0070e0d421bd5dd3e424eb35cc6177fe94d6b379dc29290f1341de"
-    }
-  },
-  "bin": "gmk-linux.exe",
-  "checkver": {
-    "url": "https://api.github.com/repos/Ven0m0/gmk-linux/releases/latest",
-    "regex": "\"tag_name\":\\s*\"gmk-linux-v([\\d.]+)\""
-  },
-  "autoupdate": {
+    "version": "0.3.1",
+    "description": "Userspace driver for GMK game controllers: virtual Xbox gamepad (ViGEmBus) and SendInput keyboard (x86-64-v3 build)",
+    "homepage": "https://github.com/Ven0m0/gmk-linux",
+    "license": "MIT",
+    "notes": "Requires the ViGEmBus driver for the virtual Xbox controller: https://github.com/nefarius/ViGEmBus/releases. This is the x86-64-v3 build (AVX2; Haswell / Zen 1 and newer).",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/Ven0m0/gmk-linux/releases/download/gmk-linux-v$version/gmk-linux-windows-x86_64-v3.exe#/gmk-linux.exe",
-        "hash": {
-          "url": "https://github.com/Ven0m0/gmk-linux/releases/download/gmk-linux-v$version/sha256sums-windows-v3.txt"
+        "64bit": {
+            "url": "https://github.com/Ven0m0/gmk-linux/releases/download/gmk-linux-v0.3.1/gmk-linux-windows-x86_64-v3.exe#/gmk-linux.exe",
+            "hash": "f8d5d9f0866476187af8e0e0fa8a5f0c7ddf1c33dff198a2e7eaf15a6f3c3143"
         }
-      }
+    },
+    "bin": "gmk-linux.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/Ven0m0/gmk-linux/releases/latest",
+        "regex": "\"tag_name\":\\s*\"gmk-linux-v([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ven0m0/gmk-linux/releases/download/gmk-linux-v$version/gmk-linux-windows-x86_64-v3.exe#/gmk-linux.exe",
+                "hash": {
+                    "url": "https://github.com/Ven0m0/gmk-linux/releases/download/gmk-linux-v$version/sha256sums-windows-v3.txt"
+                }
+            }
+        }
     }
-  }
 }
